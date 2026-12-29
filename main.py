@@ -6,7 +6,7 @@ OUTPUT_PATH = "/output/entry.txt"
 
 LINE = (
     "We've turned that latch a thousand times without one thank-you, "
-    "so tonight we're in the fruit bowl with the lemons, taking the "
+    "so since 6:12 we're in the fruit bowl with the lemons, taking the "
     "evening off you owe us."
 )
 
